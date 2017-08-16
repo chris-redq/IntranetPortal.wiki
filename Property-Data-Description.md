@@ -1,7 +1,7 @@
 The portal only support property data of 5 boroughs of New York City. The portal would use the backend API (https://ds.redq.com/property/Help/Api/GET-api-physicaldata-nyc-propertyBBL-GeneralInformation_addresscleanup) to load the property data. The backend api would query the property master database. The original data sources of property master database are New York City Assessment file and Pluto file.
 
 ## Assessment file
-*  Description: Assessment file is a MDB database file that lists the assessed value of every property, which updated annually by the Department of Finance. 
+*  Assessment file is a MDB database file that lists the assessed value of every property, which updated annually by the Department of Finance. 
 *  Download Link: http://www1.nyc.gov/site/finance/taxes/property-assessments.page
 *  The data contains the property key, property market values, assessed values, property descriptive information. The detail description: http://www1.nyc.gov/assets/finance/downloads/tar/tarfieldcodes.pdf
 *  How to use? 
