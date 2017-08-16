@@ -1,4 +1,4 @@
-The portal only support property data of 5 borough of New York City. The portal would use the backend API (https://ds.redq.com/property/Help/Api/GET-api-physicaldata-nyc-propertyBBL-GeneralInformation_addresscleanup) to load the property data. The backend api would query the property master database. The original data sources of property are New York City Assessment file and Pluto file.
+The portal only support property data of 5 boroughs of New York City. The portal would use the backend API (https://ds.redq.com/property/Help/Api/GET-api-physicaldata-nyc-propertyBBL-GeneralInformation_addresscleanup) to load the property data. The backend api would query the property master database. The original data sources of property master database are New York City Assessment file and Pluto file.
 
 ## Assessment file
 *  Description: Assessment file is a MDB database file that lists the assessed value of every property, which updated annually by the Department of Finance. 
@@ -40,7 +40,9 @@ The portal only support property data of 5 borough of New York City. The portal 
     "Latitude": 1.0
   }
 ```
-
+## PLUTO file
+The geographic data in property master database is from PLUTO file, which is Extensive land use and geographic data at the tax lot level and contains more than seventy fields derived from data maintained by city agencies.
+For detail please see: https://github.com/StevenWuRedQ/EmailExtractor/wiki/Data-Source
 
 
 
